@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    width: 320px;
+    text-align: center;
+}
+
+.buttons {
+    margin: 15px 0;
+}
+
+button {
+    padding: 8px 14px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#likeBtn { background: #4CAF50; color: white; }
+#dislikeBtn { background: #f44336; color: white; }
+.reset { background: #888; color: white; margin-top: 15px; }
+
+.comment-box {
+    margin-top: 15px;
+}
+
+#commentInput {
+    width: 200px;
+    padding: 6px;
+}
+
+#commentsList {
+    margin-top: 15px;
+    max-height: 120px;
+    overflow-y: auto;
+    text-align: left;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
